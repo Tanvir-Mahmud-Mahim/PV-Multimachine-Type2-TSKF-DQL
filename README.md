@@ -4,7 +4,7 @@ Simulation code and raw results for the article
 
 > T. M. Mahim, M. M. Rahman, A. S. N. Huda, S. I. Khan,
 > "PV Farm linked Multimachine Network Control With Reinforcement Learning Based Adaptive Type-2-TSKF Inference"
-> (revised manuscript, Energy Conversion and Management: X).
+> (revised manuscript, International Journal of Electrical Power & Energy Systems).
 
 The code simulates a 12-bus power network with three synchronous generators and a PV farm (and an IEEE 39-bus variant).
 It compares an interval type-2 Takagi–Sugeno–Kang fuzzy (type-2-TSKF) stabiliser, whose rule-group weights are
