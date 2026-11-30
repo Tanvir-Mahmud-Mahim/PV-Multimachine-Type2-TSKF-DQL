@@ -1,0 +1,6 @@
+# Versions with which the code was last run (Python 3.13); other recent versions are expected to work.
+numpy==2.5.3
+scipy==1.18.1
+numba==0.68.1
+matplotlib==3.11.2
+PYPOWER==5.1.21
