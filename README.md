@@ -39,6 +39,7 @@ pip install -r requirements.txt
 | `make_figures.py` | figures of the main article |
 | `results/` | raw results used in the article (`tune_*.json`, `exp12.json`, `logs12.npz`, `bias.json`, `exp39.json`, `logs39.npz`, `exp_si.json`, `action_screen.json`, `stats12.json`, `agent_seed0.npz`) |
 | `figures/` | the figures as used in the article |
+| `LICENSE` | Apache License 2.0 |
 
 ## Running
 
@@ -65,3 +66,12 @@ python3 experiments_si.py --figures-only
 
 Figures are written to `figures/` (set the environment variable `FIGDIR` to change this).
 The random seeds are fixed in the scripts, so the runs are repeatable on the same software versions.
+
+## Licence
+
+This code is released under the Apache License 2.0 (see `LICENSE`).
+Copyright 2026 Tanvir M. Mahim, M. Mosaddequr Rahman, A. S. Nazmul Huda and Shahidul I. Khan.
+
+## How to cite
+
+If you use this code, please cite the article listed at the top of this page.
